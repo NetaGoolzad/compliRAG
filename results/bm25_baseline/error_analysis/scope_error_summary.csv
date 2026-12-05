@@ -1,0 +1,4 @@
+﻿scope,known_relevant_pairs,retrieved_pairs,missed_pairs,recall
+conversation,180,110,70,0.6111111111111112
+event,35,33,2,0.9428571428571428
+topic,41,38,3,0.926829268292683

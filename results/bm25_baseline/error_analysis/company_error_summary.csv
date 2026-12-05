@@ -1,0 +1,7 @@
+﻿company_id,missed_relevant_pairs,missed_violation_pairs,missed_mandatory_pairs,average_rank
+BANK_A,13,1,13,20.0
+BANK_B,9,1,9,19.22222222222222
+RET_A,16,1,16,21.25
+RET_B,5,2,5,21.6
+TEL_A,25,4,21,26.6
+TEL_B,7,1,6,18.857142857142858

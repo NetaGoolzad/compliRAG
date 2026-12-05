@@ -1,0 +1,7 @@
+﻿Company,Rule Vocabulary,Conversation Vocabulary,Shared Tokens,Vocabulary Coverage (%)
+BANK_A,325,218,60,27.52
+BANK_B,363,231,54,23.38
+RET_A,367,236,90,38.14
+RET_B,403,217,86,39.63
+TEL_A,766,234,83,35.47
+TEL_B,461,234,78,33.33
