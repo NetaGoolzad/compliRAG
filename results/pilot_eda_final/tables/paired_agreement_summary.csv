@@ -1,0 +1,9 @@
+﻿Subset,Source,Cases,Agreement (%),Cohen's Kappa,Violation Precision (%),Violation Recall (%),Violation F1 (%),True Positives,False Positives,False Negatives,True Negatives
+All Paired,Original,43,88.3721,0.5326,100.0,42.8571,60.0,3,0,4,36
+All Paired,AI Review,43,90.6977,0.6483,100.0,57.1429,72.7273,4,0,3,36
+Human Rechecked,Original,14,71.4286,0.125,,0.0,0.0,0,0,3,11
+Human Rechecked,AI Review,14,78.5714,0.4167,100.0,33.3333,50.0,1,0,2,11
+Human Reported,Original,29,96.5517,0.838,100.0,75.0,85.7143,3,0,1,25
+Human Reported,AI Review,29,96.5517,0.838,100.0,75.0,85.7143,3,0,1,25
+Random,Original,30,93.3333,0.7143,100.0,60.0,75.0,3,0,2,25
+Random,AI Review,30,93.3333,0.7143,100.0,60.0,75.0,3,0,2,25

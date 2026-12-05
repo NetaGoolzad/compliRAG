@@ -1,0 +1,7 @@
+﻿company_id,COMPLIANT,VIOLATION,NOT_APPLICABLE,INSUFFICIENT_EVIDENCE,Total Annotations,Conversations,Unique Rules,Annotations per Conversation,Applicable Annotations,Violation Rate (%)
+TEL_A,38,9,4,0,51,5,19,10.2,47,19.15
+TEL_B,34,5,2,0,41,5,18,8.2,39,12.82
+BANK_A,39,3,1,0,43,5,19,8.6,42,7.14
+BANK_B,34,7,1,0,42,5,18,8.4,41,17.07
+RET_A,39,5,0,0,44,5,18,8.8,44,11.36
+RET_B,34,10,0,0,44,5,18,8.8,44,22.73

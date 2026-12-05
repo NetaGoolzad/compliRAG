@@ -1,0 +1,23 @@
+﻿Metric,Value
+Original Annotations,261.0
+Final Annotations,265.0
+Net Annotation Increase,4.0
+Total Conversations,30.0
+Total Companies,6.0
+Total Sectors,3.0
+Unique Evaluated Rules,110.0
+Average Annotations per Conversation,8.83
+Compliant Annotations,218.0
+Violation Annotations,39.0
+Not Applicable Annotations,8.0
+Insufficient Evidence Annotations,0.0
+Applicable Annotations,257.0
+Violation Rate (%),15.18
+Chunk-Level Annotations,205.0
+Conversation-Level Annotations,60.0
+Human Reviewed Annotations,47.0
+Human Rechecked Annotations,18.0
+Human Reported Annotations,29.0
+Not Human Reviewed Annotations,218.0
+Human Review Coverage (%),17.74
+Human Rechecked Coverage (%),6.79
