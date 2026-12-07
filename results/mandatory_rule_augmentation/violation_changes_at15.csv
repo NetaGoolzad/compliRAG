@@ -1,0 +1,8 @@
+conversation_id,company_id,rule_id,always_check,rank,mandatory_rank,change
+PILOT_BANK_B_05,BANK_B,BANK_B_R026,True,21,5,gained
+PILOT_BANK_B_05,BANK_B,BANK_B_R002,True,26,6,gained
+PILOT_RET_B_05,RET_B,RET_B_R003,True,27,5,gained
+PILOT_RET_B_05,RET_B,RET_B_R027,True,30,6,gained
+PILOT_TEL_A_05,TEL_A,TEL_A_R004,True,17,4,gained
+PILOT_TEL_A_05,TEL_A,TEL_A_R054,True,21,5,gained
+PILOT_TEL_A_05,TEL_A,TEL_A_R059,True,30,7,gained
