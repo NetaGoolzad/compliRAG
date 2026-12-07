@@ -1,0 +1,18 @@
+{
+  "rrf_constant": 60,
+  "k_values": [
+    1,
+    3,
+    5,
+    10,
+    15
+  ],
+  "tie_break": "rule_id",
+  "mandatory_augmentation": false,
+  "input_sha256": {
+    "bm25_baseline.zip": "e13093824968da28d52c919adb5e43d9c4df0b91c33688e2d2f193c3538fc4d1",
+    "semantic_retrieval.zip": "8782d7679e81e0b06ab468a5f608f717f2002ac8b8735a5385069d435d4a836c"
+  },
+  "pandas": "2.2.3",
+  "numpy": "2.4.6"
+}
