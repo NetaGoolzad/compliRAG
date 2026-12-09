@@ -1,0 +1,32 @@
+{
+    "experiment_id": "free_v2_558b7c4f384c6e43",
+    "evaluation_type": "initial_development_evaluation",
+    "total_predictions": 5,
+    "evaluable_predictions": 5,
+    "unannotated_predictions": 0,
+    "correct_predictions": 5,
+    "reference_agreement": 1.0,
+    "human_reviewed_pairs": 1,
+    "human_reviewed_agreement": 1.0,
+    "ground_truth_distribution": {
+        "COMPLIANT": 5
+    },
+    "prediction_distribution": {
+        "COMPLIANT": 5
+    },
+    "input_tokens": 3024,
+    "output_tokens": 3196,
+    "reasoning_tokens": 2648,
+    "total_tokens": 6220,
+    "reported_cost_usd": 0.0,
+    "additional_api_calls": 0,
+    "limitations": [
+        "Single conversation",
+        "Single company",
+        "Only COMPLIANT reference labels",
+        "Limited human validation",
+        "Partial pilot annotations",
+        "Development sample only",
+        "Evidence exactness does not establish sufficiency"
+    ]
+}
