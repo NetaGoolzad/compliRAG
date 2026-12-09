@@ -1,0 +1,44 @@
+{
+  "project": "CompliRAG",
+  "timestamp_utc": "2026-12-07T12:06:17.085095+00:00",
+  "repository": "NetaGoolzad/compliRAG",
+  "data_revision": "cb13d6d65b3c79a5c54ed86e480b23a6e2131dc9",
+  "bm25_results_revision": "d6d9c42",
+  "model": "intfloat/multilingual-e5-base",
+  "model_revision": null,
+  "model_revision_pinned": false,
+  "device": "cpu",
+  "embedding_dimension": 768,
+  "max_sequence_length": 512,
+  "batch_size": 16,
+  "normalized_embeddings": true,
+  "similarity": "cosine via normalized dot product",
+  "candidate_pool": "company-specific",
+  "k_values": [
+    1,
+    3,
+    5,
+    10,
+    15
+  ],
+  "counts": {
+    "rules": 210,
+    "conversations": 30,
+    "annotations": 265,
+    "known_relevant": 256,
+    "known_violations": 39
+  },
+  "versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cpu",
+    "sentence-transformers": "5.7.0",
+    "rank-bm25": "0.2.2"
+  },
+  "limitations": [
+    "Partial judgments",
+    "Small synthetic pilot",
+    "Union and mandatory projections use unequal candidate budgets",
+    "Retrieval is not violation classification"
+  ]
+}

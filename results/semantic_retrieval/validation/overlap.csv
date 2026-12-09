@@ -1,0 +1,14 @@
+﻿validation_check,passed
+Correct overlap summary size,True
+Correct relevant totals,True
+Correct violation totals,True
+Overlap categories sum to total,True
+Correct BM25 overlap counts,True
+Correct semantic overlap counts,True
+Union counts are consistent,True
+Union covers at least BM25 results,True
+Union covers at least semantic results,True
+BM25 relevant counts reproduced,True
+BM25 violation counts reproduced,True
+Semantic relevant counts reproduced,True
+Semantic violation counts reproduced,True

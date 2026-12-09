@@ -1,0 +1,27 @@
+﻿target,attribute,value,total_known,bm25_missed,semantic_missed,both_missed,semantic_recall
+Known relevant,company_id,BANK_A,42,13,8,2,0.8095238095238095
+Known relevant,company_id,BANK_B,41,9,9,2,0.7804878048780488
+Known relevant,company_id,RET_A,44,16,10,5,0.7727272727272727
+Known relevant,company_id,RET_B,44,5,17,4,0.6136363636363636
+Known relevant,company_id,TEL_A,46,25,26,15,0.43478260869565216
+Known relevant,company_id,TEL_B,39,7,12,4,0.6923076923076923
+Known relevant,scope,conversation,180,70,72,30,0.6
+Known relevant,scope,event,35,2,2,0,0.9428571428571428
+Known relevant,scope,topic,41,3,8,2,0.8048780487804879
+Known relevant,always_check,False,76,5,10,2,0.868421052631579
+Known relevant,always_check,True,180,70,72,30,0.6
+Known relevant,any_human_review,False,209,58,67,26,0.6794258373205742
+Known relevant,any_human_review,True,47,17,15,6,0.6808510638297872
+Known violations,company_id,BANK_A,3,1,0,0,1.0
+Known violations,company_id,BANK_B,7,1,2,1,0.7142857142857143
+Known violations,company_id,RET_A,5,1,0,0,1.0
+Known violations,company_id,RET_B,10,2,2,2,0.8
+Known violations,company_id,TEL_A,9,4,6,3,0.3333333333333333
+Known violations,company_id,TEL_B,5,1,1,1,0.8
+Known violations,scope,conversation,15,8,7,5,0.5333333333333333
+Known violations,scope,event,13,0,2,0,0.8461538461538461
+Known violations,scope,topic,11,2,2,2,0.8181818181818182
+Known violations,always_check,False,24,2,4,2,0.8333333333333334
+Known violations,always_check,True,15,8,7,5,0.5333333333333333
+Known violations,any_human_review,False,29,7,8,5,0.7241379310344828
+Known violations,any_human_review,True,10,3,3,2,0.7

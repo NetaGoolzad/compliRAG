@@ -1,0 +1,14 @@
+﻿validation_check,passed
+Correct company summary size,True
+Correct sector summary size,True
+All six companies represented,True
+All three sectors represented,True
+Both methods represented by company,True
+Both methods represented by sector,True
+Five conversations per company,True
+Ten conversations per sector,True
+No duplicate company records,True
+No duplicate sector records,True
+Company totals match overall totals,True
+Sector totals match overall totals,True
+All sector names mapped,True
