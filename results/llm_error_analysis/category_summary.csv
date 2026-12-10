@@ -1,0 +1,5 @@
+category,count,fraction_of_disagreements
+Applicability ambiguity,1,0.25
+Applicability and partial compliance,1,0.25
+Cross-rule contamination,1,0.25
+Subjective interpretation,1,0.25
