@@ -1,0 +1,13 @@
+﻿scope,reference,average,n,correct,accuracy,precision,recall,f1
+previously_reviewed,original,macro,16,12,0.75,0.6060606060606061,0.4666666666666666,0.5079365079365079
+previously_reviewed,original,weighted,16,12,0.75,0.8863636363636364,0.75,0.7857142857142857
+previously_reviewed,original,micro,16,12,0.75,0.75,0.75,0.75
+not_previously_reviewed,original,macro,14,13,0.9285714285714286,0.6666666666666666,0.6,0.6296296296296297
+not_previously_reviewed,original,weighted,14,13,0.9285714285714286,1.0,0.9285714285714286,0.9603174603174603
+not_previously_reviewed,original,micro,14,13,0.9285714285714286,0.9285714285714286,0.9285714285714286,0.9285714285714286
+previously_reviewed,adjudicated,macro,16,12,0.75,0.6060606060606061,0.4666666666666666,0.5079365079365079
+previously_reviewed,adjudicated,weighted,16,12,0.75,0.8863636363636364,0.75,0.7857142857142857
+previously_reviewed,adjudicated,micro,16,12,0.75,0.75,0.75,0.75
+not_previously_reviewed,adjudicated,macro,14,14,1.0,1.0,1.0,1.0
+not_previously_reviewed,adjudicated,weighted,14,14,1.0,1.0,1.0,1.0
+not_previously_reviewed,adjudicated,micro,14,14,1.0,1.0,1.0,1.0
